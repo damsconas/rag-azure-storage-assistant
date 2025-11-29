@@ -1,0 +1,30 @@
+{
+  "name": "rag-storage-assistant-backend",
+  "version": "1.0.0",
+  "description": "Backend for RAG Assistant using Azure Storage",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^2.0.2",
+    "dotenv": "^16.3.1",
+    "@azure/storage-blob": "^12.29.1",
+    "langchain": "^0.0.206",
+    "@langchain/openai": "^0.0.10",
+    "@langchain/community": "^0.0.20",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0",
+    "csv-parse": "^5.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["rag", "azure", "storage", "langchain", "vector"],
+  "author": "",
+  "license": "MIT"
+}
