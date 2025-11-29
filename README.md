@@ -10,6 +10,8 @@ A powerful Retrieval-Augmented Generation (RAG) system that allows you to upload
 This project enables intelligent document analysis through a conversational AI interface. Users can upload PDF documents, which are automatically processed, chunked, and embedded using LangChain. The system then provides accurate, context-aware answers to questions about the document content, complete with citations and page references.
 
 ![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 
 ## ✨ Key Features
 
